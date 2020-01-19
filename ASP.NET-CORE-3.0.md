@@ -1,4 +1,4 @@
-create file SqlDbContext.cs
+create the file SqlDbContext.cs
 
 ``` C#
  public class SqlDbContext : DbContext
@@ -27,7 +27,7 @@ create file SqlDbContext.cs
 
 ```
 
-on Startup.cs
+on the Startup.cs
 ``` C#
   // This method gets called by the runtime. Use this method to add services to the container.
   public void ConfigureServices(IServiceCollection services)
@@ -55,7 +55,7 @@ on Startup.cs
 
 ```
 
-create file stuent.xml
+create the file stuent.xml
 ``` xml
 <?xml version="1.0" encoding="utf-8" ?>
 <commands namespace="student">
@@ -87,7 +87,7 @@ create file stuent.xml
 
 </commands>
 ```
-create file SqlBatisController.cs
+create the file SqlBatisController.cs
 
 ``` C#
 [ApiController]
