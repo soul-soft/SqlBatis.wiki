@@ -117,6 +117,7 @@ public class SqlBatisController : ControllerBase
             .ExecuteQuery<Student>();
         return Ok(data);
     }
+    
     //return sql
     [HttpGet]
     public IActionResult GetCommand()
